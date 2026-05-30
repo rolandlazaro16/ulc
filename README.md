@@ -6,20 +6,19 @@ Full-stack platform for the Unity Learners Club reading community.
 
 ```
 ULC/
-├── frontend/          # Next.js 15 (App Router) + Tailwind
+├── src/               # Next.js App Router
+├── public/            # Static assets (logo, etc.)
 ├── backend/           # Spring Boot (to be added)
-├── docs/              # Architecture & database design
 └── docker/            # Compose & deployment (planned)
 ```
 
-## Frontend (Next.js)
+## Next.js app
 
 Branded landing page, auth shells, member dashboard scaffold, and API client wired for Spring Boot.
 
 ```bash
-cd frontend
 npm install
-cp .env.example .env.local
+copy .env.example .env.local
 npm run dev
 ```
 
@@ -33,11 +32,7 @@ Open [http://localhost:3000](http://localhost:3000).
 - Secondary: `#B08D57`
 - Tagline: *Empowering Growth Through Knowledge*
 
-Replace `frontend/public/logo.svg` with the official club logo.
-
-## Documentation
-
-- [Next.js + Spring Boot architecture](./docs/NEXTJS-ARCHITECTURE.md)
+Replace `public/logo.svg` with the official club logo.
 
 ## Next steps
 
