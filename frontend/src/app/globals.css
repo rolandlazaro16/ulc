@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-ulc-primary: #0b0b1a;
+  --color-ulc-secondary: #b08d57;
+  --color-ulc-background: #ffffff;
+  --color-ulc-muted: #f5f5f5;
+  --color-ulc-primary-foreground: #ffffff;
+  --color-ulc-secondary-foreground: #0b0b1a;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ulc-background text-ulc-primary antialiased;
+  }
+
+  .dark body {
+    @apply bg-ulc-primary text-ulc-background;
+  }
+}
