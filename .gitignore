@@ -31,3 +31,6 @@ next-env.d.ts
 # misc
 .DS_Store
 *.pem
+
+# Separate portfolio repo (https://github.com/rolandlazaro16/terryinfo)
+/TerryInfo/
